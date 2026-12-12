@@ -37,7 +37,7 @@
         {
             "platform": "Instagram",
             "label": "Let's be mutuals on Instagram!",
-            "url": "https://www.instagram.com/sharinaadem"
+            "url": "https://www.instagram.com/ina._.404/"
         }
     ],
     "skills": [
@@ -71,7 +71,7 @@
             "title": "Team Bulletin Board",
             "description": "A role-based internal bulletin board with reader, writer, and admin roles. It uses GitHub OAuth login, server-side auth, row-level security for data access, and an audit trail on every post change.",
             "image": "images/project1.jpg",
-            "imageAlt": "Preview image of the Team Bulletin Board project",
+            "imageAlt": "Role guard code (guards.ts) from the Team Bulletin Board repository",
             "technologies": ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
             "category": "Web App",
             "link": "https://github.com/sharinaadem/team-bulletin-board"
@@ -80,7 +80,7 @@
             "title": "Advisory Monitoring Backend",
             "description": "The backend API for an advisory monitoring system, built over a series of ITE18 lab activities.",
             "image": "images/project2.jpg",
-            "imageAlt": "Preview image of the Advisory Monitoring Backend project",
+            "imageAlt": "Students controller code from the Advisory Monitoring Backend repository",
             "technologies": ["NestJS", "TypeScript"],
             "category": "Backend",
             "link": "https://github.com/sharinaadem/advisory-monitoring-backend"
@@ -89,7 +89,7 @@
             "title": "RMI Products (MS Access DB)",
             "description": "A Java client-server activity. The server reads product records from an MS Access database through JDBC, and the client receives them over Java RMI.",
             "image": "images/project3.jpg",
-            "imageAlt": "Preview image of the RMI Products project",
+            "imageAlt": "Server.java from the RMI Products repository",
             "technologies": ["Java", "Java RMI", "JDBC", "MS Access"],
             "category": "Backend",
             "link": "https://github.com/sharinaadem/RMI-Products-AccessDB"
@@ -98,8 +98,8 @@
             "title": "Student Info Site",
             "description": "A student information website showing how to build pages from reusable components and props.",
             "image": "images/project4.jpg",
-            "imageAlt": "Preview image of the Student Info Site project",
-            "technologies": ["Vue", "JavaScript", "CSS"],
+            "imageAlt": "Home page component (index.vue) from the Student Info Site repository",
+            "technologies": ["Nuxt", "Vue", "TypeScript", "CSS"],
             "category": "Web App",
             "link": "https://github.com/sharinaadem/student-info-site"
         },
@@ -107,7 +107,7 @@
             "title": "Student Directory",
             "description": "A student directory where users search for a student by name. This lab activity covers DOM manipulation, the fetch API, and forms.",
             "image": "images/project5.jpg",
-            "imageAlt": "Preview image of the Student Directory project",
+            "imageAlt": "Student Directory app showing a grid of student cards",
             "technologies": ["HTML", "CSS", "JavaScript"],
             "category": "Web App",
             "link": "https://github.com/sharinaadem/student-directory-lab"
@@ -116,7 +116,7 @@
             "title": "Todo App",
             "description": "A to-do list app where users can add, check off, and delete tasks. Tasks are saved in the browser with localStorage.",
             "image": "images/project6.jpg",
-            "imageAlt": "Preview image of the Todo App project",
+            "imageAlt": "Todo App with three tasks, one checked off",
             "technologies": ["HTML", "CSS", "JavaScript"],
             "category": "Web App",
             "link": "https://github.com/sharinaadem/todo-app"
