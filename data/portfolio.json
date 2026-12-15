@@ -68,58 +68,49 @@
     ],
     "projects": [
         {
-            "title": "Team Bulletin Board",
-            "description": "A role-based internal bulletin board with reader, writer, and admin roles. It uses GitHub OAuth login, server-side auth, row-level security for data access, and an audit trail on every post change.",
+            "title": "Sulti",
+            "description": "A pitch-practice web app and installable PWA for student founders. It keeps a startup's pitch materials in one workspace, drafts a pitch script from them, and gives feedback on recorded practice runs, covering time, pace, filler words and judge-style Q&A.",
             "image": "images/project1.jpg",
-            "imageAlt": "Role guard code (guards.ts) from the Team Bulletin Board repository",
-            "technologies": ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
-            "category": "Web App",
-            "link": "https://github.com/sharinaadem/team-bulletin-board"
+            "imageAlt": "Sulti logo: a microphone with blue sound waves",
+            "technologies": ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "Gemini API"],
+            "category": "Full Stack",
+            "link": "https://sharinaadem.github.io/project-showcase/sulti/"
         },
         {
-            "title": "Advisory Monitoring Backend",
-            "description": "The backend API for an advisory monitoring system, built over a series of ITE18 lab activities.",
+            "title": "Handum",
+            "description": "A web app that turns a year of photos into a Wrapped-style recap. Users pick the months, add photos, videos and captions, and get an animated recap they can share with a link.",
             "image": "images/project2.jpg",
-            "imageAlt": "Students controller code from the Advisory Monitoring Backend repository",
-            "technologies": ["NestJS", "TypeScript"],
-            "category": "Backend",
-            "link": "https://github.com/sharinaadem/advisory-monitoring-backend"
+            "imageAlt": "Handum logo with a Memory Lane badge",
+            "technologies": ["Next.js", "Supabase", "Tailwind CSS"],
+            "category": "Web App",
+            "link": "https://sharinaadem.github.io/project-showcase/handum/"
         },
         {
-            "title": "RMI Products (MS Access DB)",
-            "description": "A Java client-server activity. The server reads product records from an MS Access database through JDBC, and the client receives them over Java RMI.",
+            "title": "CHARMS",
+            "description": "The Community and Homeowner Association Records Management System, a full-stack system for an HOA office. It covers block and lot records, monthly dues billing, payments and bulletins for homeowners.",
             "image": "images/project3.jpg",
-            "imageAlt": "Server.java from the RMI Products repository",
-            "technologies": ["Java", "Java RMI", "JDBC", "MS Access"],
-            "category": "Backend",
-            "link": "https://github.com/sharinaadem/RMI-Products-AccessDB"
+            "imageAlt": "CHARMS logo with a house over the letter a",
+            "technologies": ["Nuxt", "Vue", "Tailwind CSS", "NestJS", "Prisma", "PostgreSQL"],
+            "category": "Full Stack",
+            "link": "https://sharinaadem.github.io/project-showcase/charms/"
         },
         {
-            "title": "Student Info Site",
-            "description": "A student information website showing how to build pages from reusable components and props.",
+            "title": "Tambong",
+            "description": "A campus attendance system for large university events. Admins run events and watch live counts, committee members scan students at stations even when offline, and students check in by scanning a QR code that changes after every scan.",
             "image": "images/project4.jpg",
-            "imageAlt": "Home page component (index.vue) from the Student Info Site repository",
-            "technologies": ["Nuxt", "Vue", "TypeScript", "CSS"],
-            "category": "Web App",
-            "link": "https://github.com/sharinaadem/student-info-site"
+            "imageAlt": "Tambong logo: University Attendance Platform",
+            "technologies": ["Vue 3", "Vite", "Laravel", "PostgreSQL", "Redis"],
+            "category": "Full Stack",
+            "link": "https://sharinaadem.github.io/project-showcase/tambong/"
         },
         {
-            "title": "Student Directory",
-            "description": "A student directory where users search for a student by name. This lab activity covers DOM manipulation, the fetch API, and forms.",
+            "title": "ABAY",
+            "description": "Assistive Bilingual Aid for You, a team project that reads fingerspelling and Filipino Sign Language word signs from a webcam and translates them into English or Tagalog. Camera frames are processed on the device and never sent.",
             "image": "images/project5.jpg",
-            "imageAlt": "Student Directory app showing a grid of student cards",
-            "technologies": ["HTML", "CSS", "JavaScript"],
-            "category": "Web App",
-            "link": "https://github.com/sharinaadem/student-directory-lab"
-        },
-        {
-            "title": "Todo App",
-            "description": "A to-do list app where users can add, check off, and delete tasks. Tasks are saved in the browser with localStorage.",
-            "image": "images/project6.jpg",
-            "imageAlt": "Todo App with three tasks, one checked off",
-            "technologies": ["HTML", "CSS", "JavaScript"],
-            "category": "Web App",
-            "link": "https://github.com/sharinaadem/todo-app"
+            "imageAlt": "ABAY logo with a smiling hand mascot",
+            "technologies": ["TypeScript", "Vite", "MediaPipe", "Python", "OpenCV"],
+            "category": "Computer Vision",
+            "link": "https://abay-sl.vercel.app/"
         }
     ]
 }
