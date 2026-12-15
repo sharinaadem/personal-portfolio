@@ -155,7 +155,7 @@ function renderProjects(projects){
                 <ul class="tech-list" aria-label="Technologies used">
                     ${project.technologies.map((tech)=> `<li class="chip">${tech}</li>`).join("")}
                 </ul>
-                <a href="${project.link}" class="project-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                <a href="${project.link}" class="project-link" target="_blank" rel="noopener noreferrer">View project</a>
             </div>
         `
         projectsGrid.append(projectCard);
