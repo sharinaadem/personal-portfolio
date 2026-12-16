@@ -36,9 +36,12 @@ A personal portfolio website that shows my profile, skills, projects, education,
 │   └── style.css
 ├── js/
 │   └── script.js
-└── images/
-    ├── profile.jpg
-    └── project1.jpg … project6.jpg
+├── images/
+│   ├── profile.jpg
+│   └── project1.jpg … project5.jpg
+└── screenshots/
+    ├── desktop.png
+    └── mobile.png
 ```
 
 ## How It Works
@@ -72,8 +75,3 @@ Then open http://localhost:8000.
 | Desktop | Mobile |
 |---------|--------|
 | ![Desktop view](screenshots/desktop.png) | ![Mobile view](screenshots/mobile.png) |
-
-## To Do Before Submission
-- [ ] Replace the placeholder images in `images/` with my profile photo and project screenshots (keep the same filenames).
-- [ ] Check the Facebook and Instagram URLs in `data/portfolio.json`.
-- [ ] Capture desktop and mobile screenshots from the live site and save them in `screenshots/`.
